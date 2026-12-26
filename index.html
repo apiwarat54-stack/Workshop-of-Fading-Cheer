@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop of Fading Cheer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-wrapper">
+        <canvas id="gameCanvas" width="900" height="550"></canvas>
+
+        <div id="hud" class="hidden">
+            <div class="hud-item">
+                <span class="label">วันที่</span>
+                <span id="day-display">1 / 4</span>
+            </div>
+            <div class="hud-item">
+                <span class="label">ห้อง</span>
+                <span id="room-display">Main Workshop</span>
+            </div>
+            <div class="hud-item">
+                <span class="label">ของขวัญ</span>
+                <span id="gift-display">0 / 8</span>
+            </div>
+            <div class="hud-item">
+                <span class="label">ภาพถ่าย</span>
+                <span id="photo-display">0 / 4</span>
+            </div>
+            <button id="album-btn" type="button" class="hud-btn">📷 อัลบั้ม</button>
+            <button id="mute-btn" type="button" class="hud-btn">🔊 เสียง</button>
+        </div>
+
+        <div id="controls-hint" class="hidden">
+            เดิน: <b>WASD / ลูกศร</b> | โต้ตอบ / เก็บของ: <b>E</b> หรือ <b>Spacebar</b>
+        </div>
+
+        <div id="dialogue-box" class="hidden">
+            <div id="dialogue-speaker">ซานต้า</div>
+            <div id="dialogue-text">...</div>
+            <div class="dialogue-next">กด E, Space หรือคลิกที่กล่องนี้เพื่อไปต่อ ▾</div>
+        </div>
+
+        <div id="album-modal" class="modal hidden">
+            <div class="modal-content">
+                <h2>📷 ภาพถ่ายคริสต์มาสที่เก็บได้</h2>
+                <div id="photo-grid"></div>
+                <button id="close-album" type="button" class="action-btn">ปิดอัลบั้ม</button>
+            </div>
+        </div>
+
+        <div id="title-screen" class="overlay">
+            <h1 class="title">Workshop of Fading Cheer</h1>
+            <p class="subtitle">ค่ำคืนที่สีสันและเสียงหัวเราะค่อยๆ จางหายไป...</p>
+            <button id="start-btn" type="button" class="action-btn">เริ่มทำงาน</button>
+        </div>
+
+        <div id="transition-screen" class="overlay hidden">
+            <h2 id="transition-title">คืนที่ 1 สิ้นสุดลง</h2>
+            <p id="transition-text">...</p>
+        </div>
+
+        <div id="ending-screen" class="overlay hidden">
+            <h1 id="ending-title">ความจริงใต้ชุดสีแดง</h1>
+            <p id="ending-text">...</p>
+            <button id="restart-btn" type="button" class="action-btn">เล่นใหม่อีกครั้ง</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
